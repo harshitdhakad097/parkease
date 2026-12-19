@@ -1,22 +1,22 @@
-#slots{
+.slots{
     
 align-items: center;
 padding: 5px;
 justify-content: center;
     background-color: aquamarine;
-    width: 250px;
+    width: 540px;
     height: 300px;
-img{
-    height: 100px;
-   position: relative;
-   justify-content: flex-end;
-    margin-top: 0%;
-    margin-right: 0%;
-
-}
      margin: 100px;
     display: flex;
     flex: 1;
+    border: 100px;
+    border-color: tomato;
+    border-radius: 50px;
+    img{
+        height: 250px;
+        width: 200px;
+    }
+    
    
 }
 #all-slots{
